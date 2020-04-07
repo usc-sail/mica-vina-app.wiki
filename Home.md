@@ -13,13 +13,13 @@ In VINA, we focus on gendered analysis of vocal participation by providing perce
 
 The pipeline consists of two main technical components for audio processing of the multimedia inputs.
 
-1. #### Speech Activity Detection
+1. #### Speech Activity Detection - [github](https://github.com/usc-sail/mica-speech-activity-detection)
 
 Speech Activity Detection (SAD) is the process of classifying a given audio-segment as speech or non-speech. SAD is often a preliminary step to most other end-goal tasks such as speaker recognition, gender identification and speech recognition. 
 
-For VINA, we use a state-of-the-art SAD model developed for the domain of movies. The model uses a convolutional architecture which takes in 64-dimensional log-mel filterbank features as audio input. For more details about the model training/benchmarking, please refer to the [ICASSP publication](http://150.162.46.34:8080/icassp2019/ICASSP2019/pdfs/0004105.pdf). Also, link to [github](https://github.com/usc-sail/mica-speech-activity-detection)
+For VINA, we use a state-of-the-art SAD model developed for the domain of movies. The model uses a convolutional architecture which takes in 64-dimensional log-mel filterbank features as audio input. For more details about the model training/benchmarking, please refer to the [ICASSP publication](http://150.162.46.34:8080/icassp2019/ICASSP2019/pdfs/0004105.pdf).
 
-2. #### Gender Identification
+2. #### Gender Identification - [github](https://github.com/usc-sail/mica-gender-from-audio)
 
-After SAD, each detected speech segment is then processed to identify the corresponding speaker's gender from audio. For this purpose, we use a model developed for identifying gender from movie audio (state-of-the-art). The gender ID system uses audioset *[vggish](https://github.com/tensorflow/models/tree/master/research/audioset/vggish)* features as input. For details about the model training, refer to the [InterSpeech publication](https://github.com/usc-sail/mica-gender-from-audio)
+After SAD, each detected speech segment is then processed to identify the corresponding speaker's gender from audio. For this purpose, we use a model developed for identifying gender from movie audio (state-of-the-art). The gender ID system uses audioset *[vggish](https://github.com/tensorflow/models/tree/master/research/audioset/vggish)* features as input. For details about the model training, refer to the [InterSpeech publication](https://sail.usc.edu/~mica/pubs/hebbar2018improving.pdf)
 
