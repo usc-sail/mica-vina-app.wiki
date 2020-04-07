@@ -28,3 +28,7 @@ The pipeline consists of two main technical components for audio processing of t
 2. We recognize that gender is a social construct and is non-binary. This application identifies two presentations of gender based on the development data.
 3. We acknowledge that automatically identifying gender is a culturally sensitive topic. Our research and development is carried out respectfully and in the ultimate interest of promoting diversity and inclusion of persons in meetings.
 
+## Acknowledgements
+Project collaborators: *Fernando Rivera* and *Tracy Tuplin* from [International Telecommunication Union](www.itu.int)
+
+Website and Logo design: *Swarna Hebbar* (incl. website)
