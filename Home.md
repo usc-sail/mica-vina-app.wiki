@@ -8,7 +8,7 @@ In VINA, we focus on gendered analysis of vocal participation by providing perce
 
 ### Description of the VINA pipeline:
 
-![VINA pipeline](images/spte2.png)
+![VINA pipeline](images/spte2.jpg)
 
 The pipeline consists of two main technical components for audio processing of the multimedia inputs.
 
