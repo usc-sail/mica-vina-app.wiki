@@ -1,2 +1,2 @@
-![VINA logo](images/vina2.png)
+![VINA logo](images/vina1.png)
 Welcome to the wiki for Vina!
