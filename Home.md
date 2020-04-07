@@ -7,7 +7,9 @@ Vocal participation analysis in decision-making meetings can give a preliminary 
 In VINA, we focus on gendered analysis of vocal participation by providing percentage female speaking time estimates during the course of a meeting. 
 
 ### Description of the VINA pipeline:
-
+<p align="center"> 
+<img src="images/spte2.jpg">
+</p>
 ![VINA pipeline](images/spte2.jpg)
 
 The pipeline consists of two main technical components for audio processing of the multimedia inputs.
