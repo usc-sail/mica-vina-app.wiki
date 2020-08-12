@@ -1,5 +1,5 @@
 ### Welcome to the wiki for Vocal participation In multiparty iNterActions (VINA)!
-![VINA logo](images/vina1.png)
+![VINA logo](images/vina2.png)
 
 VINA has been developed for the purposes of making state-of-the-art neural network models for multimedia applications available to the public for robust, accurate and automated analysis of multiparty interactions. 
 Vocal participation analysis in decision-making meetings can give a preliminary insight into diversity and inclusion in highly influential interactions. Such analysis can be carried out along various demographics such as gender (male vs female vs other), age (child vs adult) and even race.
